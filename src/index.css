@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+/* DOĞRU: index.css -> src/ klasöründe olduğu için yolları buna göre veriyoruz */
+@source "../index.html";                 /* proje kökünden gelen index.html */
+@source "./**/*.{js,ts,jsx,tsx}";        /* src altındaki tüm dosyalar */
+
+/* opsiyonel tema ayarın */
+@theme {
+  --font-sans: ui-sans-serif, system-ui, sans-serif;
+}
+
+/* ufak reset */
+html, body, #root { height: 100%; }
